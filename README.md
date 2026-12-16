@@ -2,7 +2,7 @@
 
 <b>Founder, builder, and product manager based in Los Angeles, California</b>
 
-I combine product leadership experience, product strategy understanding, and growing Claude Code development skills to rapidly prototype ideas, turn ideas into products, and products into monetization.
+I combine product leadership experience, product strategy understanding, and growing Claude Code development skills to prototype ideas, turning those ideas into products, and those products into monetized ventures.
 
 ## What I'm building
 
@@ -14,7 +14,7 @@ A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Arc
 
 ## How I build
 
-I use the Claude environment to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decisions, through iterative design phases, on to development and working software where I deliver commercial marketing direction. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
+I use the Claude environment to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decision-making, through iterative design, to development, and shipped software where I refine commercial marketing direction. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
 
 ## Professional experience
 
@@ -23,7 +23,7 @@ Before building software, I worked for over 10 years as a product manager, busin
 
 ## Tools and technologies
 
-Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Vercel · OpenAI APIs
+Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Vercel
 
 
 ## Current focus
@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-Based in Los Angeles, California, I'm open to working on fast-moving product opportunities, startups, offering early-stage collaboration.
+Based in Los Angeles, California, I'm open to working on fast-moving product opportunities, emerging startups, and offer early-stage collaboration.
 
 
 <!--
