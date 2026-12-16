@@ -2,9 +2,9 @@
 
 <b>Founder, builder, and product manager from rainy London based in sunny Los Angeles.</b>
 
-I combine product leadership, product strategy understanding, UX expertise, and growing Claude Code development skills. I am currently prototyping ideas, turning ideas into products, and shipping products.
+I combine product leadership, UX expertise, and growing Claude Code development skills which I am using to prototype ideas, and turn those ideas into winning products.
 
-## What I'm building
+## What I'm currently building
 
 ### Pug Papa
 
