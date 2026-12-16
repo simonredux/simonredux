@@ -2,7 +2,7 @@
 
 <b>Founder, builder, and product manager based in Los Angeles, California</b>
 
-I combine product leadership experience, product strategy understanding, and growing Claude Code development skills to prototype ideas, turning ideas into products, and products into monetized ventures.
+I combine product leadership, product strategy expertise, and growing Claude Code development skills to prototype ideas, turning ideas into products, and products into monetized ventures.
 
 ## What I'm building
 
@@ -13,11 +13,11 @@ A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Arc
 
 ## How I build
 
-I use Claude to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decision-making, through iterative design, to development, and to final shipped software where I refine commercial marketing direction and strategy. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
+I use Claude to ideate and develop ideas into PRDs, moving from product concept and architecture decision-making, through design, to development, and to final shipped software where I refine commercial marketing direction and strategy. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
 
 ## Professional experience
 
-Before building software, I worked for over 10 years as a product manager, business leader, and UX strategist responsible for hiring and leading UX design and engineering talent to deliver complex healthcare digital products. That experience shapes what I build and allows me to bring years of UX expertise and user understanding to modern SaaS product leadership.
+Before building software, I worked for over 10 years as a product manager, business leader, and UX strategist responsible for hiring and leading UX design and engineering talent to deliver complex digital products in healthcare. That experience shapes what I build and allows me to bring years of UX expertise and user understanding to modern SaaS product leadership.
 
 
 ## Tools and technologies
@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-Based in Los Angeles, California, I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager or Cofounder.
+Based in Los Angeles, California, I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager or building Cofounder.
 
 
 <!--
