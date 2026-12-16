@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-Based in Los Angeles, California, I'm open to working on fast-moving product opportunities, emerging startups, and offer early-stage collaboration.
+Based in Los Angeles, California, I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager or Cofounder.
 
 
 <!--
