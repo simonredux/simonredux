@@ -2,7 +2,7 @@
 
 <b>Founder, builder, and product manager based in Los Angeles, California</b>
 
-I combine product leadership experience, product strategy understanding, and growing Claude Code development skills to prototype ideas, turning those ideas into products, and those products into monetized ventures.
+I combine product leadership experience, product strategy understanding, and growing Claude Code development skills to prototype ideas, turning ideas into products, and products into monetized ventures.
 
 ## What I'm building
 
@@ -13,7 +13,7 @@ A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Arc
 
 ## How I build
 
-I use the Claude environment to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decision-making, through iterative design, to development, and shipped software where I refine commercial marketing direction. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
+I use Claude to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decision-making, through iterative design, to development, and to final shipped software where I refine commercial marketing direction and strategy. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
 
 ## Professional experience
 
@@ -29,7 +29,7 @@ Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Verc
 
 Advancing Pug Papa to production by year-end 2026.
 
-Building out initial products on [Ambient Click](https://github.com/Ambient-Click), a new digital products studio, during Q1 of 2027.
+Building out initial products on [Ambient Click](https://github.com/Ambient-Click), a digital products studio, during Q1 of 2027.
 
 ## Featured work
 
