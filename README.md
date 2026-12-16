@@ -29,7 +29,7 @@ Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Verc
 
 Advancing Pug Papa to production by year-end 2026.
 
-Building out initial products on [Ambient Click](https://github.com/Ambient-Click) (my own digital products studio) during Q1 of 2027.
+Building out initial products on [Ambient Click](https://github.com/Ambient-Click), a new digital products studio, during Q1 of 2027.
 
 ## Featured work
 
