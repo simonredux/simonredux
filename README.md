@@ -11,7 +11,6 @@ I combine product leadership experience, product strategy understanding, and gro
 A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Archie, have escaped into a maze inspired by Hampton Court in England. You have five minutes to find them, catch them, and exit the maze before groundsman Tom locks the gates. 
 
 
-
 ## How I build
 
 I use the Claude environment to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decision-making, through iterative design, to development, and shipped software where I refine commercial marketing direction. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
@@ -28,8 +27,9 @@ Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Verc
 
 ## Current focus
 
-Advancing Pug Papa to production by end of 2026
-Building out initial products on Ambient Click - a digital products studio, in early 2027.
+Advancing Pug Papa to production by year-end 2026.
+
+Building out initial products on Ambient Click - my own digital products studio, during Q1 of 2027.
 
 ## Featured work
 
