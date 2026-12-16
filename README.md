@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-Based in Los Angeles, California, I'm open to joining fast-moving product opportunities and emerging startups as a remote or hybrid Product Manager.
+I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager in the Los Angeles area (hybrid) or worldwide (remote).
 
 
 <!--
