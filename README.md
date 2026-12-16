@@ -2,7 +2,7 @@
 
 <b>Founder, builder, and product manager from rainy London based in sunny Los Angeles.</b>
 
-I combine product leadership, UX expertise, and growing Claude Code development skills which I am using to prototype ideas, and turn those ideas into winning products.
+I combine product leadership, UX expertise, and growing Claude Code development skills which I am using to prototype ideas, and turn those ideas into commercial products.
 
 ## What I'm currently building
 
@@ -13,7 +13,7 @@ A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Arc
 
 ## How I build
 
-I use Claude to ideate and develop ideas into PRDs, moving from product concept and architecture decision-making, through design, development, and final shipped software where I refine commercial marketing direction and strategy. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
+I use Claude to ideate and develop ideas into PRDs, moving from product concept and architecture planning, through design, development, and final shipped software where I refine the commercial marketing direction and strategy. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
 
 ## Professional experience
 
@@ -29,7 +29,7 @@ Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Verc
 
 Advancing Pug Papa to production by year-end 2026.
 
-Building out initial products on [Ambient Click](https://github.com/Ambient-Click), a digital products studio, during Q1 of 2027.
+Building out products on [Ambient Click](https://github.com/Ambient-Click), a digital products studio venture.
 
 ## Featured work
 
@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-Based in Los Angeles, California, I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager or building Cofounder.
+Based in Los Angeles, California, I'm open to joining fast-moving product opportunities and emerging startups as a remote Product Manager.
 
 
 <!--
