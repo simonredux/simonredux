@@ -2,7 +2,7 @@
 
 <b>Founder, builder, and product manager from rainy London based in sunny Los Angeles.</b>
 
-I combine product leadership, product strategy expertise, and growing Claude Code development skills to prototype ideas, turning ideas into products, and products into monetized ventures.
+I combine product leadership, product strategy understanding, UX expertise, and growing Claude Code development skills. I am currently prototyping ideas, turning ideas into products, and shipping products.
 
 ## What I'm building
 
