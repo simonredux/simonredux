@@ -1,6 +1,6 @@
 ## Hi, I'm Simon 👋
 
-<b>Founder, builder, and product manager from rainy London based in sunny Los Angeles.</b>
+<b>Founder, builder, and Product Manager from rainy London based in sunny Los Angeles.</b>
 
 I combine product leadership, UX expertise, and growing Claude Code development skills which I am using to prototype ideas, and turn those ideas into commercial products.
 
