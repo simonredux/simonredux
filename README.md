@@ -22,7 +22,7 @@ Before building software, I worked for over 10 years as a product manager, busin
 
 ## Tools and technologies
 
-Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Vercel
+Next.js · JavaScript · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Vercel
 
 
 ## Current focus
@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager in the Los Angeles area in a hybrid role, or worldwide in a remote role, so reach out if you want to chat.
+I'm interested in joining fast-moving product opportunities and emerging startups as a Product Manager in the Los Angeles area in a hybrid role, or worldwide as a remote role, so reach out if you want to chat.
 
 
 <!--
