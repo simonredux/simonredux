@@ -27,9 +27,9 @@ Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Verc
 
 ## Current focus
 
-Advancing Pug Papa to production by year-end 2026.
+Advancing Pug Papa to production by Y/E 2026.
 
-Building out products on [Ambient Click](https://github.com/Ambient-Click), my digital products studio venture.
+Building out products for [Ambient Click](https://github.com/Ambient-Click), my digital products studio venture.
 
 ## Featured work
 
@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager in the Los Angeles area (hybrid) or worldwide (remote) so feel free to reach out if you want to chat.
+I'm open to joining fast-moving product opportunities and emerging startups as a Product Manager in the Los Angeles area in a hybrid role, or worldwide in a remote role, so reach out if you want to chat.
 
 
 <!--
