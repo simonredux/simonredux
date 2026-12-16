@@ -8,15 +8,17 @@ I combine product leadership experience, product strategy understanding, and gro
 
 ### Pug Papa
 
-A first-person 3D hedge-maze game for the browser.
+A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Archie, have escaped into a maze inspired by Hampton Court in England. You have five minutes to find them, catch them, and exit the maze before groundsman Tom locks the gates. 
+
+
 
 ## How I build
 
-I use the Claude environment to ideate and develop ideas, strategies, and PRDs before moving to development, and moving from product concept to working software and defining product strategy, design, architecture decisions, testing, and commercial direction. This is founder-led building, supported by AI tools and grounded in product development, not a claim to years of traditional software-engineering experience.
+I use the Claude environment to ideate and develop ideas and strategies into PRDs, moving from product concept and architecture decisions, through iterative design phases, on to development and working software where I deliver commercial marketing direction. This is founder-led building and marketing, supported by AI tools and grounded in rapid product development, not a claim to years of traditional software-engineering experience.
 
 ## Professional experience
 
-Before building software, I worked for over 10 years as a product manager, business leader, and UX strategist responsible for hiring and leading UX design and engineering talent to deliver complex healthcare products. That experience shapes what I build and allows me to bring years of UX expertise and user understanding to modern SaaS products and services.
+Before building software, I worked for over 10 years as a product manager, business leader, and UX strategist responsible for hiring and leading UX design and engineering talent to deliver complex healthcare digital products. That experience shapes what I build and allows me to bring years of UX expertise and user understanding to modern SaaS product leadership.
 
 
 ## Tools and technologies
@@ -27,15 +29,15 @@ Next.js · TypeScript · React · Tailwind CSS · Supabase · PostgreSQL · Verc
 ## Current focus
 
 Advancing Pug Papa to production by end of 2026
-Building out an initial batch of products on Ambient Click.
+Building out initial products on Ambient Click - a digital products studio, in early 2027.
 
 ## Featured work
 
-GitHub profile
+Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
-Pug Papa website
+## Reach out
 
-Based in Los Angeles, California. I'm open to working on fast-moving product opportunities, startups, and growing businesses, and offering early-stage collaboration.
+Based in Los Angeles, California, I'm open to working on fast-moving product opportunities, startups, offering early-stage collaboration.
 
 
 <!--
