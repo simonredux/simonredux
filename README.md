@@ -1,6 +1,6 @@
 ## Hi, I'm Simon 👋
 
-<b>Founder, builder, and product manager based in Los Angeles, California</b>
+<b>A founder, builder, and product manager from London based in Los Angeles, California</b>
 
 I combine product leadership, product strategy expertise, and growing Claude Code development skills to prototype ideas, turning ideas into products, and products into monetized ventures.
 
