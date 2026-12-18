@@ -29,7 +29,7 @@ Next.js · JavaScript · TypeScript · React · Tailwind CSS · Supabase · Post
 
 Advancing Pug Papa to production by Y/E 2026.
 
-Building products for [Ambient Click](https://github.com/Ambient-Click), a digital product studio venture hosting what I build.
+Building products for [Ambient Click](https://github.com/Ambient-Click), a digital product studio venture.
 
 ## Featured work
 
