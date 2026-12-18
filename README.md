@@ -29,7 +29,7 @@ Next.js · JavaScript · TypeScript · React · Tailwind CSS · Supabase · Post
 
 Advancing Pug Papa to production by Y/E 2026.
 
-Building products for [Ambient Click](https://github.com/Ambient-Click), a digital product studio where I will host what I build.
+Building products for [Ambient Click](https://github.com/Ambient-Click), a digital product studio venture hosting what I build.
 
 ## Featured work
 
@@ -37,7 +37,7 @@ Check out the [Pug Papa: Coming soon](https://pugpapa.com) page.
 
 ## Reach out
 
-I'm interested in joining fast-moving product opportunities and emerging startups as a Product Manager in the Los Angeles area in a hybrid role, or worldwide as a remote role, so reach out if you want to chat.
+In 2027 I'm interested in joining a fast-moving product opportunity or emerging startup as a Product Manager in the Los Angeles area, or elsewhere in a remote capacity, so please reach out if you want to chat.
 
 
 <!--
